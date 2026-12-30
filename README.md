@@ -37,7 +37,9 @@ motto: "Build it. Break it. Understand it. Make it better."
 
 ### ⚡ Tech Stack
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,nodejs,php,git,github,linux,bash,cloudflare,vscode&theme=dark&perline=13" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java,go,rust,cpp,kotlin,dart,ruby,php&theme=dark&perline=13" alt="Languages" />
+<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,mysql,postgres,mongodb,docker,git,github,linux,bash,cloudflare,vscode&theme=dark&perline=14" alt="Tools" />
 
 </div>
 
