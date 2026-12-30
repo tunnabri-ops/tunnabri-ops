@@ -65,7 +65,7 @@ motto: "Build it. Break it. Understand it. Make it better."
 ### 📊 GitHub Stats
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tunnabri-ops&theme=github_dark" height="165" alt="Profile details" />
-<img src="https://streak-stats.demolab.com?user=tunnabri-ops&hide_border=true&background=0D1117&ring=00FF9C&fire=FF6B6B&currStreakLabel=00C9FF&sideLabels=FFFFFF&dates=8B949E" height="165" alt="Contribution streak" />
+<img src="https://streak-stats.demolab.com?user=tunnabri-ops&hide_border=true&background=0D1117&ring=00FF9C&fire=FF6B6B&currStreakLabel=00FF9C&sideLabels=FFFFFF&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" height="165" alt="Contribution streak" />
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tunnabri-ops&theme=github_dark" height="165" alt="Repos per language" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tunnabri-ops&theme=github_dark" height="165" alt="Most commit language" />
